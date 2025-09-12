@@ -15,11 +15,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Hananneh\\RiderProjects\\webapp1\\webapp1\\webapp1.csproj",
+      "projectUniqueName": "C:\\Users\\Hananneh\\RiderProjects\\repo-webapp1\\webapp1.csproj",
       "projectName": "webapp1",
-      "projectPath": "C:\\Users\\Hananneh\\RiderProjects\\webapp1\\webapp1\\webapp1.csproj",
+      "projectPath": "C:\\Users\\Hananneh\\RiderProjects\\repo-webapp1\\webapp1.csproj",
       "packagesPath": "C:\\Users\\Hananneh\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Hananneh\\RiderProjects\\webapp1\\webapp1\\obj\\",
+      "outputPath": "C:\\Users\\Hananneh\\RiderProjects\\repo-webapp1\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
